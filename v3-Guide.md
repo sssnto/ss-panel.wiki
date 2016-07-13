@@ -5,7 +5,7 @@ Welcome to the ss-panel wiki!
 
 注意：本教程基于ss-panel v3.0 及 ubuntu linux，服务器端包含：nginx、mysql、php5-fpm、redis。
 
-ss-panel控制台使用本人定制的版本：https://github.com/maxidea-com/ss-panel （基于https://github.com/orvice/ss-panel）
+ss-panel控制台使用本人定制的版本：https://github.com/sssnto/ss-panel （基于https://github.com/orvice/ss-panel，https://github.com/maxidea-com/ss-panel）
 
 感谢 orvice (ss-panel & shadowsocks-go mu)、mengskysama (shadowsocks manyuser) 对开源的贡献！
 
