@@ -1,9 +1,10 @@
 Welcome to the ss-panel wiki!
 完整版中文安装说明
 
-由于IT行业的特殊需要，shadowsocks几乎成为每个IT人员的必须工具，本教程涵盖shadowsocks多用户服务器端及ss-panel控制台安装方式，仅供参考。
+本文仅记录安装方式，引用  https://github.com/maxidea-com/ss-panel/wiki/v3-Guide 
 
-注意：本教程基于ss-panel v3.0 及 ubuntu linux，服务器端包含：nginx、mysql、php5-fpm、redis。
+注意：本教程基于ss-panel v3.0 及 ubuntu linux，服务器端包含：nginx、mysql、php5-fpm、redis。 
+我安装的服务器版本是Ubuntu 14.04 x86_64
 
 ss-panel控制台使用本人定制的版本：https://github.com/sssnto/ss-panel （基于https://github.com/orvice/ss-panel，https://github.com/maxidea-com/ss-panel）
 
