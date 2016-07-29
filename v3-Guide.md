@@ -153,7 +153,8 @@ supervisorctl start/restart/stop shadowsocks
 4.1）下载ss-panel
 
 cd /opt
-git clone https://github.com/maxidea-com/ss-panel.git
+git clone https://github.com/sssnto/orvice-ss-panel.git
+https://github.com/maxidea-com/ss-panel.git
 4.2) 下载php框架
 
 curl -sS https://getcomposer.org/installer | php -- --install-dir=/bin --filename=composer
@@ -266,3 +267,13 @@ http://sspanel.yourdomain.com/admin
 
 cd /opt/ss-panel/
 php xcat resetTraffic
+
+
+
+
+iptables -A OUTPUT -p tcp -m multiport --dport 24,25,50,57,105,106,109,110,143,158,209,218,220,465,587 -j REJECT --reject-with tcp-reset
+iptables -A OUTPUT -p tcp -m multiport --dport 993,995,1109,24554,60177,60179 -j REJECT --reject-with tcp-reset
+iptables -A OUTPUT -p tcp -m multiport --dport 24,25,50,57,105,106,109,110,143,158,209,218,220,465,587 -j DROP
+iptables -A OUTPUT -p tcp -m multiport --dport 993,995,1109,24554,60177,60179 -j DROP
+service iptables save
+service iptables restart
