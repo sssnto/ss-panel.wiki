@@ -75,6 +75,12 @@ apt-get install python-pip python-m2crypto
 pip install --upgrade pip 
 pip install --upgrade setuptools
 pip install cymysql
+
+centos
+yum install python-setuptools && easy_install pip
+yum install m2crypto git
+pip install cymysql
+
 3）安装Shadowsocks多用户版本
 
 3.1) 安装shadowsocks manyuser
