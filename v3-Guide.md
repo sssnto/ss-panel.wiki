@@ -160,7 +160,7 @@ supervisorctl start/restart/stop shadowsocks
 
 cd /opt
 git clone https://github.com/sssnto/orvice-ss-panel.git
-https://github.com/maxidea-com/ss-panel.git
+https://github.com/maxidea-com/ss-panel.git  用这个地址
 4.2) 下载php框架
 
 curl -sS https://getcomposer.org/installer | php -- --install-dir=/bin --filename=composer
